@@ -40,3 +40,7 @@ Repeat.
 📚 Light Novels • Manga • Manhwa
 
 🌱 Always learning
+
+<p align="right">
+  <img src="https://raw.githubusercontent.com/KebeliSamet0/clawd/master/assets/gif/clawd-sleeping.gif" width="220" alt="Sleeping Clawd">
+</p>
