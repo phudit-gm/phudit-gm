@@ -1,7 +1,7 @@
 <img
   align="right"
-  src="https://cleverhack.com/img/clawd.gif"
-  width="180"
+  src="https://raw.githubusercontent.com/KebeliSamet0/clawd/master/assets/gif/clawd-typing.gif"
+  width="340"
   alt="Clawd">
 
 # Hi, I'm Phudit 👋
