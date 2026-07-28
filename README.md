@@ -1,7 +1,7 @@
 <img
   align="right"
   src="https://raw.githubusercontent.com/KebeliSamet0/clawd/master/assets/gif/clawd-typing.gif"
-  width="340"
+  width="300"
   alt="Clawd">
 
 # Hi, I'm Phudit 👋
@@ -42,5 +42,7 @@ Repeat.
 🌱 Always learning
 
 <p align="right">
-  <img src="https://raw.githubusercontent.com/KebeliSamet0/clawd/master/assets/gif/clawd-sleeping.gif" width="220" alt="Sleeping Clawd">
+  <div style="width:300px; height:160px; overflow:hidden; display:inline-block;">
+    <img src="https://raw.githubusercontent.com/KebeliSamet0/clawd/master/assets/gif/clawd-sleeping.gif" width="300" style="margin-top:-210px;">
+  </div>
 </p>
