@@ -41,6 +41,7 @@ Repeat.
 
 🌱 Always learning
 
+😴 Occasionally sleeping
 <p align="right">
   <div style="width:300px; height:160px; overflow:hidden; display:inline-block;">
     <img src="https://raw.githubusercontent.com/KebeliSamet0/clawd/master/assets/gif/clawd-sleeping.gif" width="300" style="margin-top:-210px;">
