@@ -1,49 +1,25 @@
-<img
-  align="right"
-  src="https://raw.githubusercontent.com/KebeliSamet0/clawd/master/assets/gif/clawd-typing.gif"
-  width="300"
-  alt="Clawd">
-
 # Hi, I'm Phudit 👋
 
 High school student from Thailand.
 
-I'm currently learning full-stack development, software engineering,  
-AI, and open-source development.
+Currently learning full-stack development and AI.
+Long-term goal: AI Engineer / Software Architect.
 
-I enjoy building real software, exploring new technologies,  
-and continuously improving through hands-on projects.
+## Learning right now
 
-My long-term goal is to become an AI Engineer and Software Architect.
+- JavaScript / TypeScript
+- Web development (front-end + back-end)
+- Software design fundamentals
 
-<br clear="right">
+## Projects
 
-## Currently Learning
+- **[Aegis-Tanks](https://github.com/phudit-gm/Aegis-Tanks)** — a 2D tank game. Work in progress.
 
-- Full-Stack Development
-- Software Engineering
-- Artificial Intelligence
-- System Design
-- Open Source
+## Beyond coding
 
-## Philosophy
-
-Build.  
-Learn.  
-Improve.  
-Repeat.
-
-## Beyond Coding
-
-☕ INTJ
-
-📚 Light Novels • Manga • Manhwa
-
+📚 Light novels, manga, manhwa
 🌱 Always learning
 
-😴 Occasionally sleeping
-<p align="right">
-  <div style="width:300px; height:160px; overflow:hidden; display:inline-block;">
-    <img src="https://raw.githubusercontent.com/KebeliSamet0/clawd/master/assets/gif/clawd-sleeping.gif" width="300" style="margin-top:-210px;">
-  </div>
-</p>
+---
+
+*Reach me: [email](mailto:phudit.g26@gmail.com)*
